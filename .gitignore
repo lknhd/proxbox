@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+*.db
+ssh_host_key
+ssh_host_key.pub
+ssh_gateway_key
+ssh_gateway_key.pub
+config.yaml

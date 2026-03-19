@@ -1,0 +1,15 @@
+[project]
+name = "proxbox"
+version = "0.1.0"
+description = "SSH-managed LXC containers on Proxmox"
+requires-python = ">=3.11"
+dependencies = [
+    "asyncssh>=2.14",
+    "proxmoxer>=2.0",
+    "requests>=2.31",
+    "pyyaml>=6.0",
+    "aiosqlite>=0.19",
+]
+
+[project.scripts]
+proxbox = "proxbox.__main__:run"
